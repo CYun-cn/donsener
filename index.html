@@ -1,0 +1,1893 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DONSENER - 昆山东晟合新材料 | 专业工业清洗剂解决方案</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#1E6BB8',
+                        secondary: '#4AA3DF',
+                        dark: {
+                            100: '#1B263B',
+                            200: '#162035',
+                            300: '#0D1B2A',
+                            400: '#0A192F',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+            .gradient-bg {
+                background: linear-gradient(135deg, #121212 0%, #1a1a1a 100%);
+            }
+            .hero-bg {
+                background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.7)), url('https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=industrial%20manufacturing%20factory%20with%20machinery%20and%20equipment%2C%20industrial%20setting%2C%20metal%20processing%2C%20high%20quality%20photography&image_size=landscape_16_9');
+                background-size: cover;
+                background-position: center;
+            }
+            .industrial-card {
+                transition: all 0.3s ease;
+                border: 1px solid #333;
+            }
+            .industrial-card:hover {
+                border-color: #1E6BB8;
+                transform: translateY(-3px);
+                box-shadow: 0 10px 30px rgba(30, 107, 184, 0.15);
+            }
+            .section-divider {
+                height: 2px;
+                width: 60px;
+                background: #1E6BB8;
+            }
+        }
+
+        /* Editable elements styles */
+        .editable {
+            outline: 2px dashed #1E6BB8;
+            padding: 2px 4px;
+            border-radius: 4px;
+            transition: all 0.2s ease;
+        }
+
+        .editable:hover {
+            outline: 2px solid #4AA3DF;
+            background-color: rgba(30, 107, 184, 0.1);
+        }
+
+        .editable:focus {
+            outline: 2px solid #4AA3DF;
+            background-color: rgba(30, 107, 184, 0.15);
+        }
+
+        .editable-image {
+            outline: 2px dashed #1E6BB8;
+            border-radius: 4px;
+            transition: all 0.2s ease;
+        }
+
+        .editable-image:hover {
+            outline: 2px solid #4AA3DF;
+            box-shadow: 0 0 0 4px rgba(74, 163, 223, 0.2);
+        }
+    </style>
+</head>
+<body class="bg-dark-400 text-gray-200 font-sans antialiased">
+    <!-- Navigation -->
+    <nav class="bg-dark-300/95 backdrop-blur-sm shadow-md sticky top-0 z-50 border-b border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <img src="donsener-logo.png" alt="DONSENER Logo" class="h-10 w-auto">
+                    <div class="hidden md:ml-10 md:flex md:space-x-8">
+                        <a href="#home" class="text-primary border-b-2 border-primary px-1 pt-1 font-medium">首页</a>
+                        <a href="#about" class="text-gray-300 hover:text-white px-1 pt-1 font-medium">关于我们</a>
+                        <a href="#products" class="text-gray-300 hover:text-white px-1 pt-1 font-medium">产品中心</a>
+                        <a href="#production" class="text-gray-300 hover:text-white px-1 pt-1 font-medium">生产能力</a>
+                        <a href="#certificates" class="text-gray-300 hover:text-white px-1 pt-1 font-medium">资质荣誉</a>
+                        <a href="#cases" class="text-gray-300 hover:text-white px-1 pt-1 font-medium">客户案例</a>
+                        <a href="#contact" class="text-gray-300 hover:text-white px-1 pt-1 font-medium">联系我们</a>
+                    </div>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <button id="save-changes-btn" class="hidden flex items-center text-sm bg-primary text-white hover:bg-primary/90 transition-colors px-4 py-2 rounded-lg">
+                        <span class="mr-2">保存修改</span>
+                        <i class="fa fa-save"></i>
+                    </button>
+                    <button id="admin-login-btn" class="flex items-center text-sm text-gray-400 hover:text-white transition-colors">
+                        <span class="mr-2">管理模式</span>
+                        <i class="fa fa-lock"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="relative text-white overflow-hidden">
+        <!-- 轮播背景图片 -->
+        <div id="hero-carousel" class="absolute inset-0 z-0">
+            <div class="carousel-slide absolute inset-0 opacity-100 transition-opacity duration-1000" style="background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.6)), url('标题1.jpg'); background-size: cover; background-position: center;"></div>
+            <div class="carousel-slide absolute inset-0 opacity-0 transition-opacity duration-1000" style="background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.6)), url('标题2.jpg'); background-size: cover; background-position: center;"></div>
+            <div class="carousel-slide absolute inset-0 opacity-0 transition-opacity duration-1000" style="background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.6)), url('https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=industrial%20manufacturing%20factory%20with%20machinery%20and%20equipment%2C%20industrial%20setting%2C%20metal%20processing%2C%20high%20quality%20photography&image_size=landscape_16_9'); background-size: cover; background-position: center;"></div>
+            <div class="carousel-slide absolute inset-0 opacity-0 transition-opacity duration-1000" style="background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.6)), url('https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=chemical%20molecular%20structure%20abstract%20background%2C%20scientific%20technology%2C%20blue%20and%20purple%20colors%2C%20modern%20design&image_size=landscape_16_9'); background-size: cover; background-position: center;"></div>
+            <div class="carousel-slide absolute inset-0 opacity-0 transition-opacity duration-1000" style="background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.6)), url('https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=precision%20cleaning%20equipment%20in%20semiconductor%20factory%2C%20high%20tech%20manufacturing%2C%20clean%20room%20environment&image_size=landscape_16_9'); background-size: cover; background-position: center;"></div>
+        </div>
+        
+        <!-- 轮播指示器 -->
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 z-20 flex space-x-2">
+            <button class="carousel-indicator w-3 h-3 rounded-full bg-white opacity-50 hover:opacity-100 transition-opacity" data-slide="0"></button>
+            <button class="carousel-indicator w-3 h-3 rounded-full bg-white opacity-50 hover:opacity-100 transition-opacity" data-slide="1"></button>
+            <button class="carousel-indicator w-3 h-3 rounded-full bg-white opacity-50 hover:opacity-100 transition-opacity" data-slide="2"></button>
+            <button class="carousel-indicator w-3 h-3 rounded-full bg-white opacity-50 hover:opacity-100 transition-opacity" data-slide="3"></button>
+            <button class="carousel-indicator w-3 h-3 rounded-full bg-white opacity-50 hover:opacity-100 transition-opacity" data-slide="4"></button>
+        </div>
+        
+        <!-- 内容区域 -->
+        <div class="relative z-10">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-32">
+                <div class="max-w-3xl">
+                    <h1 class="text-[clamp(2rem,4vw,3rem)] font-bold mb-6 leading-tight">
+                        <span class="text-white">精密清洗剂 · 特种润滑油 · 环保水处理 · 危险化学品</span><br>
+                        <span class="text-[clamp(1.5rem,3vw,2.5rem)] text-primary">一站式解决方案</span>
+                    </h1>
+                    <p class="text-xl text-gray-300 mb-8 leading-relaxed">
+                        昆山东晟合新材料，13年专注精密清洗剂、特种润滑油、环保水处理和危险化学品研发生产，为半导体、电子、新能源等行业提供高效、环保的综合解决方案
+                    </p>
+                    <div class="flex flex-wrap gap-4">
+                        <a href="#products" class="inline-block bg-primary text-white font-medium px-8 py-3 rounded-lg shadow-lg hover:bg-primary/90 transition-all">
+                            查看产品 <i class="fa fa-arrow-right ml-2"></i>
+                        </a>
+                        <a href="#contact" class="inline-block border border-gray-500 text-white font-medium px-8 py-3 rounded-lg hover:border-primary hover:text-primary transition-all">
+                            咨询合作
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Stats Bar -->
+    <section class="bg-dark-300 border-y border-gray-800 py-6">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+                <div>
+                    <div class="text-3xl font-bold text-primary">13+</div>
+                    <div class="text-gray-400 text-sm mt-1">年行业经验</div>
+                </div>
+                <div>
+                    <div class="text-3xl font-bold text-primary">20+</div>
+                    <div class="text-gray-400 text-sm mt-1">专利技术</div>
+                </div>
+                <div>
+                    <div class="text-3xl font-bold text-primary">500+</div>
+                    <div class="text-gray-400 text-sm mt-1">合作客户</div>
+                </div>
+                <div>
+                    <div class="text-3xl font-bold text-primary">100%</div>
+                    <div class="text-gray-400 text-sm mt-1">品质保障</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-white mb-4">关于我们</h2>
+                <div class="section-divider mx-auto"></div>
+                <p class="text-gray-400 mt-6 max-w-2xl mx-auto">
+                    专注工业清洗领域，为制造业提供高品质化学制品与解决方案
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <img src="https://picsum.photos/id/60/600/400" alt="工厂车间" class="rounded-lg shadow-xl w-full">
+                </div>
+                <div>
+                    <h3 class="text-2xl font-bold text-white mb-6">昆山东晟合新材料科技有限公司</h3>
+                    <p class="text-gray-300 mb-4 leading-relaxed">
+                        公司创始于2011年，总部位于"中国百强县之首-昆山-京东智能产业园内"。我们专注于精密清洗剂、特种润滑油、水处理药剂、金属加工液、防锈油（剂）、钝化剂、危险化学品等化学制品的研发与生产，拥有国内技术领先的化学品生产基地和研发中心。
+                    </p>
+                    <p class="text-gray-300 mb-4 leading-relaxed">
+                        公司产品广泛应用于半导体、电子、新能源汽车制造、航空航天、精密机械等行业，为客户提供全方位的精密清洗、特种润滑、环保水处理和危险化学品解决方案。我们与多所高校研究所形成产学研合作，持续技术创新，拥有22项知识产权，包括3项发明专利、14项实用新型专利和4项软件著作权。
+                    </p>
+                    <p class="text-gray-300 mb-6 leading-relaxed">
+                        我们始终坚持"品质第一、客户至上"的经营理念，通过ISO9001、ISO14001、ISO45001三体系认证，以及CE/FDA国际认证，为客户提供稳定、高效、环保的产品和服务，助力制造业升级发展。
+                    </p>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="flex items-center">
+                            <i class="fa fa-check text-primary mr-2"></i>
+                            <span>ISO三体系认证</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fa fa-check text-primary mr-2"></i>
+                            <span>CE/FDA国际认证</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fa fa-check text-primary mr-2"></i>
+                            <span>22项知识产权</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fa fa-check text-primary mr-2"></i>
+                            <span>产学研合作平台</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fa fa-check text-primary mr-2"></i>
+                            <span>全流程质量管控</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fa fa-check text-primary mr-2"></i>
+                            <span>PICC百万保额承保</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Company History Section -->
+    <section id="history" class="py-20 bg-dark-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-white mb-4">发展历程</h2>
+                <div class="section-divider mx-auto"></div>
+                <p class="text-gray-400 mt-6 max-w-2xl mx-auto">
+                    十三年砥砺前行，从初创企业到行业领先
+                </p>
+            </div>
+
+            <div class="relative">
+                <!-- Timeline -->
+                <div class="absolute left-1/2 transform -translate-x-1/2 h-full w-1 bg-primary/30"></div>
+                
+                <!-- 2011 -->
+                <div class="relative mb-12">
+                    <div class="flex items-center justify-center mb-4">
+                        <div class="bg-primary text-white px-6 py-2 rounded-full font-bold text-lg">
+                            2011
+                        </div>
+                    </div>
+                    <div class="bg-dark-200 rounded-xl p-6 border border-gray-700 ml-auto mr-auto max-w-2xl">
+                        <h3 class="text-xl font-bold text-white mb-2">公司成立</h3>
+                        <p class="text-gray-400">昆山东晟合新材料科技有限公司在昆山正式成立，取得危险化学品经营许可证，专注于集成电路精密清洗剂的研发与生产，开启企业发展新篇章。</p>
+                    </div>
+                </div>
+
+                <!-- 2013 -->
+                <div class="relative mb-12">
+                    <div class="flex items-center justify-center mb-4">
+                        <div class="bg-primary text-white px-6 py-2 rounded-full font-bold text-lg">
+                            2013
+                        </div>
+                    </div>
+                    <div class="bg-dark-200 rounded-xl p-6 border border-gray-700 ml-auto mr-auto max-w-2xl">
+                        <h3 class="text-xl font-bold text-white mb-2">技术突破</h3>
+                        <p class="text-gray-400">成功研发集成电路级精密清洗剂，进入高端电子制造领域，成为多家知名半导体企业的合格供应商。</p>
+                    </div>
+                </div>
+
+                <!-- 2015 -->
+                <div class="relative mb-12">
+                    <div class="flex items-center justify-center mb-4">
+                        <div class="bg-primary text-white px-6 py-2 rounded-full font-bold text-lg">
+                            2015
+                        </div>
+                    </div>
+                    <div class="bg-dark-200 rounded-xl p-6 border border-gray-700 ml-auto mr-auto max-w-2xl">
+                        <h3 class="text-xl font-bold text-white mb-2">体系认证</h3>
+                        <p class="text-gray-400">通过ISO9001质量管理体系、ISO14001环境管理体系、ISO45001职业健康安全管理体系三体系认证，建立完善的管理体系。</p>
+                    </div>
+                </div>
+
+                <!-- 2017 -->
+                <div class="relative mb-12">
+                    <div class="flex items-center justify-center mb-4">
+                        <div class="bg-primary text-white px-6 py-2 rounded-full font-bold text-lg">
+                            2017
+                        </div>
+                    </div>
+                    <div class="bg-dark-200 rounded-xl p-6 border border-gray-700 ml-auto mr-auto max-w-2xl">
+                        <h3 class="text-xl font-bold text-white mb-2">产品线扩展</h3>
+                        <p class="text-gray-400">拓展产品线，新增特种润滑油和水处理药剂产品系列，为客户提供更全面的工业化学品解决方案。</p>
+                    </div>
+                </div>
+
+                <!-- 2019 -->
+                <div class="relative mb-12">
+                    <div class="flex items-center justify-center mb-4">
+                        <div class="bg-primary text-white px-6 py-2 rounded-full font-bold text-lg">
+                            2019
+                        </div>
+                    </div>
+                    <div class="bg-dark-200 rounded-xl p-6 border border-gray-700 ml-auto mr-auto max-w-2xl">
+                        <h3 class="text-xl font-bold text-white mb-2">产学研合作</h3>
+                        <p class="text-gray-400">与多所高校研究所建立产学研合作关系，成立技术研发中心，持续推动技术创新和产品升级。</p>
+                    </div>
+                </div>
+
+                <!-- 2021 -->
+                <div class="relative mb-12">
+                    <div class="flex items-center justify-center mb-4">
+                        <div class="bg-primary text-white px-6 py-2 rounded-full font-bold text-lg">
+                            2021
+                        </div>
+                    </div>
+                    <div class="bg-dark-200 rounded-xl p-6 border border-gray-700 ml-auto mr-auto max-w-2xl">
+                        <h3 class="text-xl font-bold text-white mb-2">新能源领域</h3>
+                        <p class="text-gray-400">成功进入新能源汽车制造领域，为新能源汽车电机、电池等关键部件提供专业清洗解决方案，获得多项发明专利。</p>
+                    </div>
+                </div>
+
+                <!-- 2023 -->
+                <div class="relative mb-12">
+                    <div class="flex items-center justify-center mb-4">
+                        <div class="bg-primary text-white px-6 py-2 rounded-full font-bold text-lg">
+                            2023
+                        </div>
+                    </div>
+                    <div class="bg-dark-200 rounded-xl p-6 border border-gray-700 ml-auto mr-auto max-w-2xl">
+                        <h3 class="text-xl font-bold text-white mb-2">行业领先</h3>
+                        <p class="text-gray-400">累计获得22项知识产权，服务客户超过500家，成为工业清洗、润滑油和金属加工液领域的领先企业，持续为客户创造价值。</p>
+                    </div>
+                </div>
+
+                <!-- 2024 -->
+                <div class="relative">
+                    <div class="flex items-center justify-center mb-4">
+                        <div class="bg-primary text-white px-6 py-2 rounded-full font-bold text-lg">
+                            2026
+                        </div>
+                    </div>
+                    <div class="bg-dark-200 rounded-xl p-6 border border-gray-700 ml-auto mr-auto max-w-2xl">
+                        <h3 class="text-xl font-bold text-white mb-2">重要突破</h3>
+                        <p class="text-gray-400">公司迎来战略布局的重要突破，全资投资成立芯清净科（苏州）新材料科技有限公司，新公司专注于电子专用材料、精密清洗化学品的研发、生产与销售，进一步延伸了工业清洗与润滑领域的产业链</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="py-20 bg-dark-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-white mb-4">产品中心</h2>
+                <div class="section-divider mx-auto"></div>
+                <p class="text-gray-400 mt-6 max-w-3xl mx-auto">
+                    覆盖半导体、电子、新能源汽车制造等多行业的全系列产品，包括精密清洗剂、特种润滑油、环保水处理和危险化学品四大系列
+                </p>
+            </div>
+
+            <!-- Product Categories Overview -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
+                <div class="bg-dark-200 rounded-xl p-6 border border-gray-700 text-center">
+                    <div class="w-16 h-16 bg-primary/20 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fa fa-tint text-primary text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">精密清洗剂</h3>
+                    <p class="text-gray-400 text-sm">半导体清洗、电子行业清洗、精密器件清洗、通用清洗</p>
+                </div>
+                <div class="bg-dark-200 rounded-xl p-6 border border-gray-700 text-center">
+                    <div class="w-16 h-16 bg-primary/20 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fa fa-cog text-primary text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">特种润滑油</h3>
+                    <p class="text-gray-400 text-sm">水溶性防锈油、水溶性拉伸油、低残留防锈剂、超长效润滑油、大形变成型加工油</p>
+                </div>
+                <div class="bg-dark-200 rounded-xl p-6 border border-gray-700 text-center">
+                    <div class="w-16 h-16 bg-primary/20 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fa fa-tint text-primary text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">环保水处理</h3>
+                    <p class="text-gray-400 text-sm">PAC、PAM、膜清洗剂、硫酸亚铁、非氧化杀菌剂、重捕剂、石灰、活性炭</p>
+                </div>
+                <div class="bg-dark-200 rounded-xl p-6 border border-gray-700 text-center">
+                    <div class="w-16 h-16 bg-primary/20 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fa fa-exclamation-triangle text-primary text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">危险化学品</h3>
+                    <p class="text-gray-400 text-sm">溶剂、酸类、碱类、易燃液体</p>
+                </div>
+            </div>
+
+            <!-- Search & Filter -->
+            <div class="bg-dark-200 rounded-xl p-6 mb-8 border border-gray-700">
+                <div class="flex flex-col md:flex-row gap-4">
+                    <div class="flex-1">
+                        <div class="relative">
+                            <input type="text" id="search-input" placeholder="搜索产品名称或描述..." 
+                                class="w-full pl-10 pr-4 py-2 bg-dark-100 border border-gray-700 rounded-lg text-white focus:ring-2 focus:ring-primary focus:border-primary">
+                            <i class="fa fa-search absolute left-3 top-1/2 transform -translate-y-1/2 text-gray-500"></i>
+                        </div>
+                    </div>
+                    <div class="w-full md:w-48">
+                        <select id="category-filter" class="w-full px-4 py-2 bg-dark-100 border border-gray-700 rounded-lg text-white focus:ring-2 focus:ring-primary focus:border-primary">
+                            <option value="">全部分类</option>
+                            <option value="精密清洗剂">精密清洗剂</option>
+                            <option value="特种润滑油">特种润滑油</option>
+                            <option value="环保水处理">环保水处理</option>
+                            <option value="危险化学品">危险化学品</option>
+                        </select>
+                    </div>
+                    <button id="add-product-btn" class="hidden items-center bg-primary text-white px-4 py-2 rounded-lg hover:bg-primary/90 transition-all">
+                        <i class="fa fa-plus mr-2"></i>添加产品
+                    </button>
+                </div>
+            </div>
+
+            <!-- Products Grid -->
+            <div id="products-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Products will be rendered here -->
+            </div>
+
+            <!-- Empty State -->
+            <div id="empty-state" class="hidden text-center py-16">
+                <i class="fa fa-search text-6xl text-gray-600 mb-4"></i>
+                <p class="text-gray-500">没有找到匹配的产品</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Process Section -->
+    <section id="service-process" class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-white mb-4">服务流程</h2>
+                <div class="section-divider mx-auto"></div>
+            </div>
+            <div class="flex justify-center">
+                <img src="fwlc2.png" alt="服务流程" class="max-w-full h-auto">
+            </div>
+        </div>
+    </section>
+
+    <!-- Production Section -->
+    <section id="production" class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-white mb-4">生产能力</h2>
+                <div class="section-divider mx-auto"></div>
+                <p class="text-gray-400 mt-6 max-w-2xl mx-auto">
+                    行业领先的生产设施与自动化系统，保障产品品质与交付效率
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="industrial-card bg-dark-200 rounded-xl p-6">
+                    <div class="w-12 h-12 bg-primary/20 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fa fa-tint text-primary text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">超纯水系统</h3>
+                    <p class="text-gray-400">
+                        采用韩国CSM聚酰胺复合抗污RO反渗透滤膜，配置EDI模块电渗析离子交换技术提纯，达标超纯水标准。
+                    </p>
+                    <div class="mt-4">
+                        <img src="超纯水系统.png" alt="超纯水系统" class="w-full h-48 object-cover rounded-lg">
+                    </div>
+                </div>
+
+                <div class="industrial-card bg-dark-200 rounded-xl p-6">
+                    <div class="w-12 h-12 bg-primary/20 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fa fa-cogs text-primary text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">IBC混料系统</h3>
+                    <p class="text-gray-400">
+                        行业领先的IBC方锥升降式混料工艺，全密闭独立料桶，一料一桶，三维空间运动混料，避免交叉污染。
+                    </p>
+                    <div class="mt-4">
+                        <img src="IBC混料系统.png" alt="IBC混料系统" class="w-full h-48 object-cover rounded-lg">
+                    </div>
+                </div>
+
+                <div class="industrial-card bg-dark-200 rounded-xl p-6">
+                    <div class="w-12 h-12 bg-primary/20 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fa fa-industry text-primary text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">高速包装设备</h3>
+                    <p class="text-gray-400">
+                        全自动颗粒包装设备，单机产能380-900袋/分钟，无尘工艺，PLC编程自动化控制系统，全程无人值守。
+                    </p>
+                    <div class="mt-4">
+                        <img src="高速包装设备.png" alt="高速包装设备" class="w-full h-48 object-cover rounded-lg">
+                    </div>
+                </div>
+
+                <div class="industrial-card bg-dark-200 rounded-xl p-6">
+                    <div class="w-12 h-12 bg-primary/20 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fa fa-desktop text-primary text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">PLC监控系统</h3>
+                    <p class="text-gray-400">
+                        自动混料罐组态监控系统，触屏控制，液位指示，自动称重，一键混和，独立控制，高效精准。
+                    </p>
+                    <div class="mt-4">
+                        <img src="PLC监控系统.png" alt="PLC监控系统" class="w-full h-48 object-cover rounded-lg">
+                    </div>
+                </div>
+
+                <div class="industrial-card bg-dark-200 rounded-xl p-6">
+                    <div class="w-12 h-12 bg-primary/20 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fa fa-flask text-primary text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">全自动罐装</h3>
+                    <p class="text-gray-400">
+                        先进全自动液体罐装设备，无间歇RC罐装工艺，罐装、旋盖、封口、贴标自动流水线作业。
+                    </p>
+                    <div class="mt-4">
+                        <img src="全自动罐装.png" alt="全自动罐装" class="w-full h-48 object-cover rounded-lg">
+                    </div>
+                </div>
+
+                <div class="industrial-card bg-dark-200 rounded-xl p-6">
+                    <div class="w-12 h-12 bg-primary/20 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fa fa-truck text-primary text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">AGV调度系统</h3>
+                    <p class="text-gray-400">
+                        AGVS中央调度系统，激光信标融合视觉自主导航，全程无人驾驶，精准配送，提升仓储效率。
+                    </p>
+                    <div class="mt-4">
+                        <img src="AGV调度系统.png" alt="AGV调度系统" class="w-full h-48 object-cover rounded-lg">
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-12 bg-dark-200 rounded-xl p-8 border border-gray-700">
+                <h3 class="text-xl font-bold text-white mb-4">品质检验能力</h3>
+                <p class="text-gray-400 mb-6">
+                    完善的检验仪器，覆盖全项目检测，保障每一批产品的品质稳定
+                </p>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                    <div class="flex items-center">
+                        <i class="fa fa-check-circle text-primary mr-2"></i>
+                        <span class="text-gray-300">外观/PH/比重检测</span>
+                    </div>
+                    <div class="flex items-center">
+                        <i class="fa fa-check-circle text-primary mr-2"></i>
+                        <span class="text-gray-300">高低温稳定性测试</span>
+                    </div>
+                    <div class="flex items-center">
+                        <i class="fa fa-check-circle text-primary mr-2"></i>
+                        <span class="text-gray-300">表面张力/润湿性</span>
+                    </div>
+                    <div class="flex items-center">
+                        <i class="fa fa-check-circle text-primary mr-2"></i>
+                        <span class="text-gray-300">微观形貌/清洁度分析</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certificates Section -->
+    <section id="certificates" class="py-20 bg-dark-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-white mb-4">资质荣誉</h2>
+                <div class="section-divider mx-auto"></div>
+                <p class="text-gray-400 mt-6 max-w-2xl mx-auto">
+                    完善的资质认证，持续的技术创新，为客户提供可靠的品质保障
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12">
+                <div>
+                    <h3 class="text-xl font-bold text-white mb-6">企业认证</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-center p-4 bg-dark-200 rounded-lg border border-gray-700">
+                            <i class="fa fa-certificate text-primary text-xl mr-4"></i>
+                            <div>
+                                <div class="text-white font-medium">ISO9001 质量体系认证</div>
+                                <div class="text-gray-400 text-sm">国际标准化组织质量管控认证</div>
+                            </div>
+                        </div>
+                        <div class="flex items-center p-4 bg-dark-200 rounded-lg border border-gray-700">
+                            <i class="fa fa-certificate text-primary text-xl mr-4"></i>
+                            <div>
+                                <div class="text-white font-medium">ISO14001 环境管理认证</div>
+                                <div class="text-gray-400 text-sm">环境管理体系国际认证</div>
+                            </div>
+                        </div>
+                        <div class="flex items-center p-4 bg-dark-200 rounded-lg border border-gray-700">
+                            <i class="fa fa-certificate text-primary text-xl mr-4"></i>
+                            <div>
+                                <div class="text-white font-medium">ISO45001 职业健康认证</div>
+                                <div class="text-gray-400 text-sm">职业健康安全管理认证</div>
+                            </div>
+                        </div>
+                        <div class="flex items-center p-4 bg-dark-200 rounded-lg border border-gray-700">
+                            <i class="fa fa-certificate text-primary text-xl mr-4"></i>
+                            <div>
+                                <div class="text-white font-medium">CE 欧盟认证 / FDA 食品级认证</div>
+                                <div class="text-gray-400 text-sm">国际市场准入认证</div>
+                            </div>
+                        </div>
+                        <div class="flex items-center p-4 bg-dark-200 rounded-lg border border-gray-700">
+                            <i class="fa fa-certificate text-primary text-xl mr-4"></i>
+                            <div>
+                                <div class="text-white font-medium">多项生产经营许可证</div>
+                                <div class="text-gray-400 text-sm">危险品/易制毒/消毒品/食品级生产许可</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <h3 class="text-xl font-bold text-white mb-6">技术荣誉</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-center p-4 bg-dark-200 rounded-lg border border-gray-700">
+                            <i class="fa fa-lightbulb-o text-primary text-xl mr-4"></i>
+                            <div>
+                                <div class="text-white font-medium">22项知识产权</div>
+                                <div class="text-gray-400 text-sm">3项发明专利、14项实用新型、4项软著</div>
+                            </div>
+                        </div>
+                        <div class="flex items-center p-4 bg-dark-200 rounded-lg border border-gray-700">
+                            <i class="fa fa-university text-primary text-xl mr-4"></i>
+                            <div>
+                                <div class="text-white font-medium">产学研合作平台</div>
+                                <div class="text-gray-400 text-sm">与多所高校研究所深度技术合作</div>
+                            </div>
+                        </div>
+                        <div class="flex items-center p-4 bg-dark-200 rounded-lg border border-gray-700">
+                            <i class="fa fa-shield text-primary text-xl mr-4"></i>
+                            <div>
+                                <div class="text-white font-medium">行业协会理事单位</div>
+                                <div class="text-gray-400 text-sm">中国工业清洗协会、洗涤用品工业协会会员</div>
+                            </div>
+                        </div>
+                        <div class="flex items-center p-4 bg-dark-200 rounded-lg border border-gray-700">
+                            <i class="fa fa-leaf text-primary text-xl mr-4"></i>
+                            <div>
+                                <div class="text-white font-medium">绿色环保认证</div>
+                                <div class="text-gray-400 text-sm">碳中和、绿色供应链、绿色企业管理认证</div>
+                            </div>
+                        </div>
+                        <div class="flex items-center p-4 bg-dark-200 rounded-lg border border-gray-700">
+                            <i class="fa fa Umbrella text-primary text-xl mr-4"></i>
+                            <div>
+                                <div class="text-white font-medium">PICC百万保额承保</div>
+                                <div class="text-gray-400 text-sm">产品责任保险，为客户保驾护航</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-12">
+                <img src="资质.png" alt="企业资质证书" class="w-full max-w-2xl mx-auto rounded-lg shadow-xl object-contain">
+            </div>
+        </div>
+    </section>
+
+    <!-- Cases Section -->
+    <section id="cases" class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-white mb-4">客户案例</h2>
+                <div class="section-divider mx-auto"></div>
+                <p class="text-gray-400 mt-6 max-w-2xl mx-auto">
+                    服务各行业头部客户，解决复杂清洗难题
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="industrial-card bg-dark-200 rounded-xl overflow-hidden cursor-pointer case-card" data-case="1">
+                    <img src="https://aka.doubaocdn.com/s/dCgh1wCuWq" alt="新能源汽车零件清洗案例" class="w-full h-56 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-white mb-3">新能源汽车电机零件清洗</h3>
+                        <p class="text-gray-400">
+                            针对新能源汽车电机齿、轴承类零件的清洗需求，我们的喷淋型清洗剂实现了常温低泡清洗，防锈清洗二合一，解决了客户的清洁度与防锈难题，助力HVN噪音前处理工艺。
+                        </p>
+                    </div>
+                </div>
+
+                <div class="industrial-card bg-dark-200 rounded-xl overflow-hidden cursor-pointer case-card" data-case="2">
+                    <img src="半导体案例.png" alt="半导体晶圆清洗案例" class="w-full h-56 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-white mb-3">半导体晶圆抛光后清洗</h3>
+                        <p class="text-gray-400">
+                            为碳化硅、蓝宝石晶圆抛光后清洗提供专用CMP清洗剂，对抛光液残留具有优异的剥离性，低残留易漂洗，满足半导体行业的超高清洁度要求，助力芯片制造工艺。
+                        </p>
+                    </div>
+                </div>
+
+                <div class="industrial-card bg-dark-200 rounded-xl overflow-hidden cursor-pointer case-card" data-case="3">
+                    <img src="防锈剂案例.png" alt="水性防锈剂案例" class="w-full h-56 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-white mb-3">水性防锈剂案例</h3>
+                        <p class="text-gray-400">
+                            水性防锈切削液测试显示，AE-356F 改款性能均衡，28h 盐雾测试钢板未锈，防锈表现优于竞品。
+                        </p>
+                    </div>
+                </div>
+
+                <div class="industrial-card bg-dark-200 rounded-xl overflow-hidden cursor-pointer case-card" data-case="4">
+                    <img src="拓普.png" alt="拓普 480h 盐雾测试案例" class="w-full h-56 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-white mb-3">拓普 480h 盐雾测试案例</h3>
+                        <p class="text-gray-400">
+                            拓普工件防锈油测试，三款油品盐雾测试均达 500h 以上防锈效果，完全满足客户防锈需求。
+                        </p>
+                    </div>
+                </div>
+
+                <div class="industrial-card bg-dark-200 rounded-xl overflow-hidden cursor-pointer case-card" data-case="5">
+                    <img src="嘉兴案例.png" alt="嘉兴双环热处理清洗案例" class="w-full h-56 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-white mb-3">嘉兴双环热处理清洗案例</h3>
+                        <p class="text-gray-400">
+                            嘉兴双环齿轮清洗测试，L229 清洗剂去油污强残留低，清洗防锈二合一，适配热处理工艺优于竞品。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Logistics Section -->
+    <section class="py-16 bg-dark-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h3 class="text-2xl font-bold text-white">全国物流配送</h3>
+                <p class="text-gray-400 mt-2">覆盖全国的配送网络，快速响应客户需求</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+                <div class="text-center p-6 bg-dark-200 rounded-lg border border-gray-700">
+                    <div class="text-primary text-3xl mb-2">24-48h</div>
+                    <div class="text-white font-medium">江浙沪皖</div>
+                    <div class="text-gray-400 text-sm">最快次日达</div>
+                </div>
+                <div class="text-center p-6 bg-dark-200 rounded-lg border border-gray-700">
+                    <div class="text-primary text-3xl mb-2">48-72h</div>
+                    <div class="text-white font-medium">京津冀/豫闽湘</div>
+                    <div class="text-gray-400 text-sm">专线直达</div>
+                </div>
+                <div class="text-center p-6 bg-dark-200 rounded-lg border border-gray-700">
+                    <div class="text-primary text-3xl mb-2">72-96h</div>
+                    <div class="text-white font-medium">偏远地区</div>
+                    <div class="text-gray-400 text-sm">安全配送</div>
+                </div>
+                <div class="text-center p-6 bg-dark-200 rounded-lg border border-gray-700">
+                    <div class="text-primary text-3xl mb-2">一件代发</div>
+                    <div class="text-white font-medium">灵活服务</div>
+                    <div class="text-gray-400 text-sm">专车配送可选</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-white mb-4">联系我们</h2>
+                <div class="section-divider mx-auto"></div>
+                <p class="text-gray-400 mt-6 max-w-2xl mx-auto">
+                    如有产品咨询或定制需求，欢迎联系我们，专业团队为您提供解决方案
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12">
+                <div>
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <div class="w-12 h-12 bg-primary/20 rounded-lg flex items-center justify-center mr-4">
+                                <i class="fa fa-map-marker text-primary text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-white font-medium mb-1">公司地址</h4>
+                                <p class="text-gray-400">江苏省昆山市花桥镇金柏路36号21栋401号厂房</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="w-12 h-12 bg-primary/20 rounded-lg flex items-center justify-center mr-4">
+                                <i class="fa fa-phone text-primary text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-white font-medium mb-1">咨询电话</h4>
+                                <p class="text-gray-400">400-887-3087</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="w-12 h-12 bg-primary/20 rounded-lg flex items-center justify-center mr-4">
+                                <i class="fa fa-clock-o text-primary text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-white font-medium mb-1">工作时间</h4>
+                                <p class="text-gray-400">周一至周五 8:30-17:30</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="w-12 h-12 bg-primary/20 rounded-lg flex items-center justify-center mr-4">
+                                <i class="fa fa-weixin text-primary text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-white font-medium mb-1">企业微信</h4>
+                                <p class="text-gray-400">DONSENER2011</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="w-12 h-12 bg-primary/20 rounded-lg flex items-center justify-center mr-4">
+                                <i class="fa fa-weibo text-primary text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-white font-medium mb-1">企业公众号</h4>
+                                <p class="text-gray-400">东晟合新材料</p>
+                            </div>
+                        </div>
+                        <div class="mt-8">
+                            <h4 class="text-white font-medium mb-4">公司位置</h4>
+                            <div class="bg-dark-300 rounded-lg p-4">
+                                <img src="地址图片.png" alt="公司位置地图" class="w-full h-64 object-cover rounded-lg cursor-pointer" id="location-image">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <div class="bg-dark-200 rounded-xl p-8">
+                        <h3 class="text-2xl font-bold text-white mb-6">客户需求收集</h3>
+                        <form id="contact-form" class="space-y-4">
+                            <div>
+                                <label for="name" class="block text-gray-300 mb-2">姓名 <span class="text-red-500">*</span></label>
+                                <input type="text" id="name" name="name" class="w-full bg-dark-300 border border-gray-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:ring-2 focus:ring-primary" required>
+                            </div>
+                            <div>
+                                <label for="company" class="block text-gray-300 mb-2">公司名称</label>
+                                <input type="text" id="company" name="company" class="w-full bg-dark-300 border border-gray-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:ring-2 focus:ring-primary">
+                            </div>
+                            <div>
+                                <label for="phone" class="block text-gray-300 mb-2">联系电话 <span class="text-red-500">*</span></label>
+                                <input type="tel" id="phone" name="phone" class="w-full bg-dark-300 border border-gray-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:ring-2 focus:ring-primary" required>
+                            </div>
+                            <div>
+                                <label for="email" class="block text-gray-300 mb-2">电子邮箱</label>
+                                <input type="email" id="email" name="email" class="w-full bg-dark-300 border border-gray-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:ring-2 focus:ring-primary">
+                            </div>
+                            <div>
+                                <label for="product" class="block text-gray-300 mb-2">意向产品</label>
+                                <select id="product" name="product" class="w-full bg-dark-300 border border-gray-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:ring-2 focus:ring-primary">
+                                    <option value="">请选择产品类型</option>
+                                    <option value="precision-cleaner">精密清洗剂</option>
+                                    <option value="special-lubricant">特种润滑油</option>
+                                    <option value="water-treatment">环保水处理</option>
+                                    <option value="hazardous-chemicals">危险化学品</option>
+                                    <option value="other">其他产品</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="message" class="block text-gray-300 mb-2">需求描述 <span class="text-red-500">*</span></label>
+                                <textarea id="message" name="message" rows="5" class="w-full bg-dark-300 border border-gray-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:ring-2 focus:ring-primary" required></textarea>
+                            </div>
+                            <div>
+                                <button type="submit" class="w-full bg-primary hover:bg-primary/90 text-white font-medium py-3 px-6 rounded-lg transition duration-300">
+                                    提交需求
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Case Detail Modal -->
+    <div id="case-modal" class="fixed inset-0 bg-black bg-opacity-75 flex items-center justify-center z-50 hidden">
+        <div class="bg-dark-200 rounded-xl max-w-4xl w-full mx-4 max-h-[90vh] overflow-y-auto">
+            <div class="relative">
+                <button id="close-case-modal" class="absolute top-4 right-4 text-gray-400 hover:text-white z-10">
+                    <i class="fa fa-times text-2xl"></i>
+                </button>
+                <img id="case-modal-image" src="" alt="" class="w-full h-96 object-cover rounded-t-xl">
+                <div class="p-8">
+                    <h3 id="case-modal-title" class="text-2xl font-bold text-white mb-4"></h3>
+                    <p id="case-modal-description" class="text-gray-400 leading-relaxed"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-dark-300 border-t border-gray-800 py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="flex items-center mb-4 md:mb-0">
+                    <img src="donsener-logo.png" alt="DONSENER" class="h-8 w-auto mr-3">
+                    <span class="text-gray-400">© 2025 昆山东晟合新材料科技有限公司. All rights reserved.</span>
+                </div>
+                <div class="flex space-x-6">
+                    <a href="#" class="text-gray-400 hover:text-primary"><i class="fa fa-weixin text-xl"></i></a>
+                    <a href="#" class="text-gray-400 hover:text-primary"><i class="fa fa-weibo text-xl"></i></a>
+                    <a href="#" class="text-gray-400 hover:text-primary"><i class="fa fa-linkedin text-xl"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Product Modal -->
+    <div id="product-modal" class="hidden fixed inset-0 bg-black/70 z-50 flex items-center justify-center p-4">
+        <div class="bg-dark-200 rounded-2xl shadow-2xl max-w-2xl w-full max-h-[90vh] overflow-y-auto border border-gray-700">
+            <div class="p-6">
+                <div class="flex justify-between items-center mb-6">
+                    <h3 class="text-2xl font-bold text-white" id="modal-title">添加新产品</h3>
+                    <button id="close-modal" class="text-gray-400 hover:text-white">
+                        <i class="fa fa-times text-xl"></i>
+                    </button>
+                </div>
+                <form id="product-form" class="space-y-4">
+                    <input type="hidden" id="product-id">
+                    
+                    <div>
+                        <label class="block text-sm font-medium text-gray-300 mb-1">产品名称 *</label>
+                        <input type="text" id="product-name" required 
+                            class="w-full px-4 py-2 bg-dark-100 border border-gray-700 rounded-lg text-white focus:ring-2 focus:ring-primary focus:border-primary">
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-medium text-gray-300 mb-1">产品分类 *</label>
+                        <select id="product-category" required 
+                            class="w-full px-4 py-2 bg-dark-100 border border-gray-700 rounded-lg text-white focus:ring-2 focus:ring-primary focus:border-primary">
+                            <option value="">选择分类</option>
+                            <option value="半导体清洗">半导体清洗</option>
+                            <option value="电子行业清洗">电子行业清洗</option>
+                            <option value="通用清洗">通用清洗</option>
+                            <option value="新能源清洗">新能源清洗</option>
+                            <option value="工业润滑油">工业润滑油</option>
+                            <option value="金属加工液">金属加工液</option>
+                            <option value="其他">其他</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-medium text-gray-300 mb-1">产品介绍 *</label>
+                        <textarea id="product-desc" rows="4" required 
+                            class="w-full px-4 py-2 bg-dark-100 border border-gray-700 rounded-lg text-white focus:ring-2 focus:ring-primary focus:border-primary"></textarea>
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-medium text-gray-300 mb-1">产品图片 *</label>
+                        <div class="border-2 border-dashed border-gray-700 rounded-lg p-6 text-center cursor-pointer">
+                            <input type="file" id="product-image" accept="image/*" class="hidden">
+                            <div id="image-placeholder">
+                                <i class="fa fa-image text-4xl text-gray-500 mb-2"></i>
+                                <p class="text-gray-400 mb-2">点击上传图片</p>
+                                <p class="text-xs text-gray-500">支持 JPG、PNG 格式</p>
+                            </div>
+                            <div id="image-preview" class="hidden">
+                                <img id="preview-img" class="max-h-48 mx-auto rounded-lg">
+                                <p class="text-sm text-gray-400 mt-2">点击更换图片</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex gap-4 pt-4">
+                        <button type="button" id="cancel-btn" class="flex-1 px-4 py-2 border border-gray-600 text-gray-300 rounded-lg hover:bg-dark-100">
+                            取消
+                        </button>
+                        <button type="submit" class="flex-1 px-4 py-2 bg-primary text-white rounded-lg hover:bg-primary/90">
+                            保存产品
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Product Detail Modal -->
+    <div id="detail-modal" class="hidden fixed inset-0 bg-black/70 z-50 flex items-center justify-center p-4">
+        <div class="bg-dark-200 rounded-2xl shadow-2xl max-w-3xl w-full max-h-[90vh] overflow-y-auto border border-gray-700">
+            <div class="p-6">
+                <div class="flex justify-between items-center mb-6">
+                    <h3 class="text-2xl font-bold text-white" id="detail-title">产品详情</h3>
+                    <button id="close-detail" class="text-gray-400 hover:text-white">
+                        <i class="fa fa-times text-xl"></i>
+                    </button>
+                </div>
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div>
+                        <img id="detail-image" class="w-full rounded-lg" alt="产品图片">
+                    </div>
+                    <div>
+                        <div class="mb-4">
+                            <span id="detail-category" class="inline-block px-3 py-1 bg-primary/20 text-primary text-sm rounded-full"></span>
+                        </div>
+                        <p id="detail-desc" class="text-gray-300 leading-relaxed"></p>
+                        <div class="mt-6 pt-6 border-t border-gray-700">
+                            <a href="#contact" class="inline-block bg-primary text-white px-6 py-2 rounded-lg hover:bg-primary/90" id="contact-btn">
+                                咨询该产品 <i class="fa fa-arrow-right ml-1"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Admin Login Modal -->
+    <div id="admin-login-modal" class="hidden fixed inset-0 bg-black/70 z-50 flex items-center justify-center p-4">
+        <div class="bg-dark-200 rounded-2xl shadow-2xl max-w-md w-full border border-gray-700">
+            <div class="p-6">
+                <div class="flex justify-between items-center mb-6">
+                    <h3 class="text-2xl font-bold text-white">管理员登录</h3>
+                    <button id="close-login" class="text-gray-400 hover:text-white">
+                        <i class="fa fa-times text-xl"></i>
+                    </button>
+                </div>
+                <form id="admin-login-form" class="space-y-4">
+                    <div>
+                        <label class="block text-sm font-medium text-gray-300 mb-1">管理员密码</label>
+                        <input type="password" id="admin-password" required 
+                            class="w-full px-4 py-3 bg-dark-100 border border-gray-700 rounded-lg text-white focus:ring-2 focus:ring-primary focus:border-primary">
+                    </div>
+                    <div class="pt-4">
+                        <button type="submit" class="w-full px-4 py-3 bg-primary text-white rounded-lg hover:bg-primary/90 transition-all">
+                            登录
+                        </button>
+                    </div>
+                    <div class="text-center text-sm text-gray-500">
+                        <p>请输入管理员密码</p>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Default products data
+        const defaultProducts = [
+            // 精密清洗剂系列
+            {
+                id: 1,
+                name: '喷淋型清洗剂 DSH-580/10/GDF803/GDF804AB',
+                category: '精密清洗剂',
+                description: '适用于新能源汽车电机齿，轴承类污垢清洗。常温低泡清洗、HVN噪音前清洗（发明专利）、防锈清洗、二合一低残留',
+                image: '喷淋清洗剂.png'
+            },
+            {
+                id: 2,
+                name: '集成线路板/SMT/治具/炉膛/光刻胶清洗剂 DSH-X系列',
+                category: '精密清洗剂',
+                description: '适用于各类松香、助焊剂、粉尘等污染物的清洗。工件表面无残留、洁净度好、对工件无腐蚀。高效清洗力,离子浓度ppm级,低气味，无闪点',
+                image: 'jcdl.png'
+            },
+            {
+                id: 3,
+                name: '半导体清洗剂 DSH-CMPCL-189A / ZRF-CMPCL-189B',
+                category: '精密清洗剂',
+                description: '适用于碳化硅晶圆、蓝宝石、铝合金及不锈钢材料抛光后的清洗，对抛光液残留具有优异的剥离性，低残留易漂洗。',
+                image: 'CMP抛光清洗剂.png'
+            },
+            {
+                id: 4,
+                name: '通用型清洗剂 DSH809/DSH116',
+                category: '精密清洗剂',
+                description: '适用于金属、非金属、油漆、陶瓷、玻璃、塑料等材料制品的污垢清洗，通用性广泛，去污力强，清洗后表面达因值32~44mN/m。',
+                image: '通用型清洗剂.png'
+            },
+            {
+                id: 5,
+                name: '铝合金除灰清洗剂 DSH-KL113',
+                category: '精密清洗剂',
+                description: '适用于铝合金的除灰清洗，光泽度可控，优异的分散除灰性能，漂洗性能优秀，有效提升铝合金表面处理质量。',
+                image: '铝合金除灰清洗剂.png'
+            },
+            {
+                id: 6,
+                name: '热处理专用清洗剂 L229/L229-50PRO/L229PRO',
+                category: '精密清洗剂',
+                description: '适用于金属热处理前后的清洗去,污力强,提升热处理表面状态,寿命持久',
+                image: '热处理清洗剂.png'
+            },
+            
+            // 特种润滑油系列
+            {
+                id: 7,
+                name: '合乳化防锈剂（取代防锈油） D-60EO',
+                category: '特种润滑油',
+                description: '适用于金属的中长期防锈低,VOC综合成本低（兑水使用）,无闪点,不易燃',
+                image: '防锈剂.png'
+            },
+            {
+                id: 8,
+                name: '金属钝化剂/封闭剂 DCH-802/509Y',
+                category: '特种润滑油',
+                description: '提升金属的耐腐蚀性,提升盐雾时间,耐酸碱,增加使用寿命。',
+                image: '钝化剂.png'
+            },
+            {
+                id: 9,
+                name: '成型拉伸油 DCH-547LI/CL5598/U842',
+                category: '特种润滑油',
+                description: '适用于金属的成型拉拔,极压性能优秀,适用于多金属,保护模具。',
+                image: '拉伸油.png'
+            },
+            {
+                id: 10,
+                name: '化学原料',
+                category: '危险化学品',
+                description: '适用于工业的辅助生成  危险化学品/易制毒化学品/易制爆化学品  氢氧化钠 纯碱 硫酸 硝酸 氢氟酸 溶剂油。',
+                image: '化学原料.png'
+            },
+            
+            // 环保水处理系列
+            {
+                id: 12,
+                name: 'PAC 聚合氯化铝',
+                category: '环保水处理',
+                description: '高效无机混凝剂，适用于各类污水处理与饮用水净化。能快速凝聚水中悬浮物、胶体及磷化物，形成密实絮体，降低浊度与 COD，投加量少、沉降速度快，是水处理工艺中常用的核心絮凝药剂。',
+                image: 'PAC.png'
+            },
+            {
+                id: 13,
+                name: 'PAM 聚丙烯酰胺',
+                category: '环保水处理',
+                description: '高分子絮凝助凝剂，可根据水质选用阴 / 阳 / 非离子型。通过吸附架桥作用，将微小絮体聚集成大颗粒矾花，显著提升沉降与污泥脱水效率，用量省、效果稳定，广泛用于市政污水、工业废水及污泥处理。',
+                image: 'PAM.png'
+            },
+            {
+                id: 14,
+                name: '活性炭',
+                category: '环保水处理',
+                description: '优质吸附材料，比表面积大、孔隙结构发达。强力吸附水中色度、异味、有机物、余氯及部分重金属，适用于深度净水、污水处理提标、废气治理等场景，净化彻底、使用安全，是环保处理的常用吸附滤料。',
+                image: '活性炭.png'
+            },
+            
+            // 危险化学品系列
+            {
+                id: 15,
+                name: '工业溶剂',
+                category: '危险化学品',
+                description: '高纯度工业溶剂，包括丙酮、乙醇、甲苯等，适用于清洗、稀释、萃取等工艺，符合国家标准。',
+                image: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=industrial%20solvent%20containers%2C%20chemical%20storage%2C%20high%20quality%20photography&image_size=square'
+            },
+            {
+                id: 16,
+                name: '酸类化学品',
+                category: '危险化学品',
+                description: '工业级酸类化学品，包括硫酸、盐酸、硝酸等，适用于金属表面处理、清洗、蚀刻等工艺，需严格按照安全规程使用。',
+                image: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=chemical%20acids%20in%20containers%2C%20industrial%20chemicals%2C%20high%20quality%20photography&image_size=square'
+            },
+            {
+                id: 17,
+                name: '碱类化学品',
+                category: '危险化学品',
+                description: '工业级碱类化学品，包括氢氧化钠、氢氧化钾等，适用于中和、皂化、清洗等工艺，具有强腐蚀性，需安全操作。',
+                image: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=industrial%20alkaline%20chemicals%2C%20chemical%20storage%20tanks%2C%20high%20quality%20photography&image_size=square'
+            },
+            {
+                id: 18,
+                name: '易燃液体',
+                category: '危险化学品',
+                description: '工业级易燃液体，包括汽油、柴油、煤油等，适用于燃料、清洗等用途，具有易燃易爆特性，需严格安全管理。',
+                image: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=flammable%20liquid%20containers%2C%20safety%20labels%2C%20high%20quality%20photography&image_size=square'
+            }
+        ];
+
+        // Global variables
+        let products = [];
+        let isAdminMode = false;
+        let currentFilter = '';
+        let currentCategory = '';
+        let savedContent = {};
+        let savedImages = {};
+
+        // DOM Elements
+        const adminLoginBtn = document.getElementById('admin-login-btn');
+        const saveChangesBtn = document.getElementById('save-changes-btn');
+        const adminLoginModal = document.getElementById('admin-login-modal');
+        const adminLoginForm = document.getElementById('admin-login-form');
+        const adminPassword = document.getElementById('admin-password');
+        const closeLogin = document.getElementById('close-login');
+        const addProductBtn = document.getElementById('add-product-btn');
+        const productsGrid = document.getElementById('products-grid');
+        const emptyState = document.getElementById('empty-state');
+        const searchInput = document.getElementById('search-input');
+        const categoryFilter = document.getElementById('category-filter');
+        const productModal = document.getElementById('product-modal');
+        const detailModal = document.getElementById('detail-modal');
+        const productForm = document.getElementById('product-form');
+        const closeModal = document.getElementById('close-modal');
+        const cancelBtn = document.getElementById('cancel-btn');
+        const closeDetail = document.getElementById('close-detail');
+        const imageUpload = document.getElementById('product-image');
+        const imagePlaceholder = document.getElementById('image-placeholder');
+        const imagePreview = document.getElementById('image-preview');
+        const previewImg = document.getElementById('preview-img');
+
+        // Initialize
+        document.addEventListener('DOMContentLoaded', function() {
+            // Load products from localStorage or use default
+            const savedProducts = localStorage.getItem('donsener_products');
+            if (savedProducts) {
+                products = JSON.parse(savedProducts);
+            } else {
+                products = defaultProducts;
+                localStorage.setItem('donsener_products', JSON.stringify(products));
+            }
+
+            // Load saved content
+            loadSavedContent();
+
+            // Render products
+            renderProducts();
+
+            // Event listeners
+            adminLoginBtn.addEventListener('click', openLoginModal);
+            closeLogin.addEventListener('click', closeLoginModal);
+            adminLoginForm.addEventListener('submit', handleAdminLogin);
+            saveChangesBtn.addEventListener('click', handleSaveChanges);
+            
+            addProductBtn.addEventListener('click', openAddModal);
+            searchInput.addEventListener('input', handleFilterChange);
+            categoryFilter.addEventListener('change', handleFilterChange);
+            closeModal.addEventListener('click', closeProductModal);
+            cancelBtn.addEventListener('click', closeProductModal);
+            closeDetail.addEventListener('click', closeDetailModal);
+            productForm.addEventListener('submit', handleFormSubmit);
+            
+            // Image upload
+            const imageArea = imagePreview.parentElement;
+            imageArea.addEventListener('click', () => imageUpload.click());
+            imageUpload.addEventListener('change', handleImageUpload);
+
+            // Close modal when clicking outside
+            adminLoginModal.addEventListener('click', function(e) {
+                if (e.target === adminLoginModal) {
+                    closeLoginModal();
+                }
+            });
+        });
+
+        // Open login modal
+        function openLoginModal() {
+            adminLoginModal.classList.remove('hidden');
+        }
+
+        // Close login modal
+        function closeLoginModal() {
+            adminLoginModal.classList.add('hidden');
+            adminLoginForm.reset();
+        }
+
+        // Handle admin login
+        function handleAdminLogin(e) {
+            e.preventDefault();
+            const password = adminPassword.value;
+            
+            if (password === '320583') {
+                // Login successful
+                closeLoginModal();
+                enableAdminMode();
+            } else {
+                // Login failed
+                alert('密码错误，请重试！');
+                adminPassword.value = '';
+                adminPassword.focus();
+            }
+        }
+
+        // Enable admin mode
+        function enableAdminMode() {
+            isAdminMode = true;
+            addProductBtn.classList.remove('hidden');
+            addProductBtn.classList.add('flex');
+            saveChangesBtn.classList.remove('hidden');
+            saveChangesBtn.classList.add('flex');
+            renderProducts();
+            enableAllEditable();
+            
+            // Update login button to show admin mode status and add logout functionality
+            adminLoginBtn.innerHTML = '<span class="mr-2">退出管理</span><i class="fa fa-unlock text-primary"></i>';
+            adminLoginBtn.classList.add('text-primary');
+            
+            // Change button behavior to logout
+            adminLoginBtn.onclick = disableAdminMode;
+        }
+
+        // Disable admin mode
+        function disableAdminMode() {
+            isAdminMode = false;
+            addProductBtn.classList.add('hidden');
+            addProductBtn.classList.remove('flex');
+            saveChangesBtn.classList.add('hidden');
+            saveChangesBtn.classList.remove('flex');
+            renderProducts();
+            enableAllEditable();
+            
+            // Update login button to show locked status and add login functionality
+            adminLoginBtn.innerHTML = '<span class="mr-2">管理模式</span><i class="fa fa-lock"></i>';
+            adminLoginBtn.classList.remove('text-primary');
+            
+            // Change button behavior back to login
+            adminLoginBtn.onclick = openLoginModal;
+        }
+
+        // Handle save changes
+        function handleSaveChanges() {
+            // Save all editable content
+            const textElements = document.querySelectorAll('h1, h2, h3, h4, p, span, a, li');
+            textElements.forEach(element => {
+                if (element.contentEditable === 'true') {
+                    const selector = getElementSelector(element);
+                    if (selector) {
+                        const content = element.innerHTML;
+                        savedContent[selector] = content;
+                    }
+                }
+            });
+            
+            // Save images
+            const images = document.querySelectorAll('img');
+            images.forEach(img => {
+                const selector = getElementSelector(img);
+                if (selector) {
+                    const src = img.src;
+                    savedImages[selector] = src;
+                }
+            });
+            
+            // Save to local storage
+            localStorage.setItem('donsener_editable_content', JSON.stringify(savedContent));
+            localStorage.setItem('donsener_editable_images', JSON.stringify(savedImages));
+            
+            // Show success message
+            alert('修改已保存！');
+            
+            // Exit admin mode
+            disableAdminMode();
+        }
+
+        // Enable all editable elements
+        function enableAllEditable() {
+            // Enable text editing
+            const textElements = document.querySelectorAll('h1, h2, h3, h4, p, span, a, li');
+            textElements.forEach(element => {
+                // Exclude save button and its children
+                if (element.closest('#save-changes-btn')) {
+                    return;
+                }
+                
+                if (isAdminMode) {
+                    element.contentEditable = 'true';
+                    element.classList.add('editable');
+                    // Remove existing listener first to avoid duplicates
+                    element.removeEventListener('blur', saveEditableContent);
+                    element.addEventListener('blur', saveEditableContent);
+                } else {
+                    element.contentEditable = 'false';
+                    element.classList.remove('editable');
+                    element.removeEventListener('blur', saveEditableContent);
+                }
+            });
+
+            // Enable image editing
+            const imageElements = document.querySelectorAll('img');
+            imageElements.forEach(img => {
+                // Exclude save button images
+                if (img.closest('#save-changes-btn')) {
+                    return;
+                }
+                
+                if (isAdminMode) {
+                    img.classList.add('editable-image');
+                    img.style.cursor = 'pointer';
+                    // Remove existing listener first to avoid duplicates
+                    img.removeEventListener('click', handleImageClick);
+                    img.addEventListener('click', handleImageClick);
+                } else {
+                    img.classList.remove('editable-image');
+                    img.style.cursor = 'default';
+                    img.removeEventListener('click', handleImageClick);
+                }
+            });
+        }
+
+        // Save editable content
+        function saveEditableContent(e) {
+            const element = e.target;
+            const content = element.innerHTML;
+            const selector = getElementSelector(element);
+            
+            // Save to global variable
+            if (selector) {
+                savedContent[selector] = content;
+                // Save to localStorage
+                localStorage.setItem('donsener_editable_content', JSON.stringify(savedContent));
+            }
+        }
+
+        // Get unique selector for element
+        function getElementSelector(element) {
+            // Generate selector based on element tag and position in parent
+            let selector = '';
+            let current = element;
+            
+            // Build selector from element up to body
+            while (current && current.tagName !== 'BODY') {
+                const tagName = current.tagName.toLowerCase();
+                const siblings = Array.from(current.parentElement.children);
+                const index = siblings.indexOf(current);
+                
+                let part = tagName;
+                if (siblings.length > 1) {
+                    part += `:nth-child(${index + 1})`;
+                }
+                
+                if (selector) {
+                    selector = `${part} > ${selector}`;
+                } else {
+                    selector = part;
+                }
+                
+                current = current.parentElement;
+            }
+            
+            return `body > ${selector}`;
+        }
+
+        // Handle image click for upload
+        function handleImageClick(e) {
+            if (!isAdminMode) return;
+            
+            const input = document.createElement('input');
+            input.type = 'file';
+            input.accept = 'image/*';
+            input.addEventListener('change', (ev) => {
+                const file = ev.target.files[0];
+                if (file) {
+                    const reader = new FileReader();
+                    reader.onload = function(event) {
+                        e.target.src = event.target.result;
+                        saveImageChange(e.target);
+                    };
+                    reader.readAsDataURL(file);
+                }
+            });
+            input.click();
+        }
+
+        // Save image change
+        function saveImageChange(img) {
+            const src = img.src;
+            const selector = getElementSelector(img);
+            
+            // Save to global variable
+            if (selector) {
+                savedImages[selector] = src;
+                // Save to localStorage
+                localStorage.setItem('donsener_editable_images', JSON.stringify(savedImages));
+            }
+        }
+
+        // Load saved content
+        function loadSavedContent() {
+            try {
+                // Load text content
+                const contentData = localStorage.getItem('donsener_editable_content');
+                savedContent = contentData ? JSON.parse(contentData) : {};
+                for (const selector in savedContent) {
+                    try {
+                        const elements = document.querySelectorAll(selector);
+                        elements.forEach(element => {
+                            element.innerHTML = savedContent[selector];
+                        });
+                    } catch (error) {
+                        console.warn('Error loading content for selector:', selector, error);
+                    }
+                }
+
+                // Load images
+                const imageData = localStorage.getItem('donsener_editable_images');
+                savedImages = imageData ? JSON.parse(imageData) : {};
+                for (const selector in savedImages) {
+                    try {
+                        const elements = document.querySelectorAll(selector);
+                        elements.forEach(img => {
+                            img.src = savedImages[selector];
+                        });
+                    } catch (error) {
+                        console.warn('Error loading image for selector:', selector, error);
+                    }
+                }
+            } catch (error) {
+                console.error('Error loading saved content:', error);
+            }
+        }
+
+        // Handle filter change
+        function handleFilterChange() {
+            currentFilter = searchInput.value.toLowerCase();
+            currentCategory = categoryFilter.value;
+            renderProducts();
+        }
+
+        // Filter products
+        function getFilteredProducts() {
+            return products.filter(product => {
+                const matchSearch = !currentFilter || 
+                    product.name.toLowerCase().includes(currentFilter) || 
+                    product.description.toLowerCase().includes(currentFilter);
+                const matchCategory = !currentCategory || product.category === currentCategory;
+                return matchSearch && matchCategory;
+            });
+        }
+
+        // Render products
+        function renderProducts() {
+            const filteredProducts = getFilteredProducts();
+            
+            if (filteredProducts.length === 0) {
+                productsGrid.classList.add('hidden');
+                emptyState.classList.remove('hidden');
+                return;
+            }
+
+            productsGrid.classList.remove('hidden');
+            emptyState.classList.add('hidden');
+
+            productsGrid.innerHTML = '';
+            filteredProducts.forEach(product => {
+                const card = document.createElement('div');
+                card.className = 'industrial-card bg-dark-200 rounded-xl overflow-hidden';
+                card.innerHTML = `
+                    <div class="relative">
+                        <img src="${product.image}" alt="${product.name}" class="w-full h-48 object-cover">
+                        <span class="absolute top-3 left-3 px-2 py-1 bg-primary/90 text-white text-xs rounded-full">${product.category}</span>
+                        ${isAdminMode ? `
+                            <div class="absolute top-3 right-3 flex gap-2">
+                                <button class="edit-btn w-8 h-8 bg-dark-300/90 rounded-full flex items-center justify-center text-gray-400 hover:text-primary" data-id="${product.id}">
+                                    <i class="fa fa-pencil"></i>
+                                </button>
+                                <button class="delete-btn w-8 h-8 bg-dark-300/90 rounded-full flex items-center justify-center text-gray-400 hover:text-red-500" data-id="${product.id}">
+                                    <i class="fa fa-trash"></i>
+                                </button>
+                            </div>
+                        ` : ''}
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-lg font-bold text-white mb-2">${product.name}</h3>
+                        <p class="text-gray-400 text-sm line-clamp-3 mb-4">${product.description}</p>
+                        <button class="detail-btn w-full py-2 border border-primary text-primary rounded-lg hover:bg-primary hover:text-white transition-all" data-id="${product.id}">
+                            查看详情
+                        </button>
+                    </div>
+                `;
+                productsGrid.appendChild(card);
+            });
+
+            // Add event listeners to buttons
+            document.querySelectorAll('.detail-btn').forEach(btn => {
+                btn.addEventListener('click', () => openDetailModal(parseInt(btn.dataset.id)));
+            });
+
+            if (isAdminMode) {
+                document.querySelectorAll('.edit-btn').forEach(btn => {
+                    btn.addEventListener('click', (e) => {
+                        e.stopPropagation();
+                        openEditModal(parseInt(btn.dataset.id));
+                    });
+                });
+
+                document.querySelectorAll('.delete-btn').forEach(btn => {
+                    btn.addEventListener('click', (e) => {
+                        e.stopPropagation();
+                        deleteProduct(parseInt(btn.dataset.id));
+                    });
+                });
+            }
+        }
+
+        // Open add product modal
+        function openAddModal() {
+            document.getElementById('modal-title').textContent = '添加新产品';
+            productForm.reset();
+            document.getElementById('product-id').value = '';
+            resetImageUpload();
+            productModal.classList.remove('hidden');
+        }
+
+        // Open edit product modal
+        function openEditModal(id) {
+            const product = products.find(p => p.id === id);
+            if (!product) return;
+
+            document.getElementById('modal-title').textContent = '编辑产品';
+            document.getElementById('product-id').value = product.id;
+            document.getElementById('product-name').value = product.name;
+            document.getElementById('product-category').value = product.category;
+            document.getElementById('product-desc').value = product.description;
+            
+            // Set image
+            previewImg.src = product.image;
+            imagePlaceholder.classList.add('hidden');
+            imagePreview.classList.remove('hidden');
+
+            productModal.classList.remove('hidden');
+        }
+
+        // Open detail modal
+        function openDetailModal(id) {
+            const product = products.find(p => p.id === id);
+            if (!product) return;
+
+            document.getElementById('detail-title').textContent = product.name;
+            document.getElementById('detail-category').textContent = product.category;
+            document.getElementById('detail-desc').textContent = product.description;
+            document.getElementById('detail-image').src = product.image;
+            document.getElementById('contact-btn').onclick = () => {
+                closeDetailModal();
+            };
+
+            detailModal.classList.remove('hidden');
+        }
+
+        // Close product modal
+        function closeProductModal() {
+            productModal.classList.add('hidden');
+        }
+
+        // Close detail modal
+        function closeDetailModal() {
+            detailModal.classList.add('hidden');
+        }
+
+        // Reset image upload
+        function resetImageUpload() {
+            imageUpload.value = '';
+            imagePlaceholder.classList.remove('hidden');
+            imagePreview.classList.add('hidden');
+        }
+
+        // Handle image upload
+        function handleImageUpload(e) {
+            const file = e.target.files[0];
+            if (!file) return;
+
+            const reader = new FileReader();
+            reader.onload = function(event) {
+                previewImg.src = event.target.result;
+                imagePlaceholder.classList.add('hidden');
+                imagePreview.classList.remove('hidden');
+            };
+            reader.readAsDataURL(file);
+        }
+
+        // Handle form submit
+        function handleFormSubmit(e) {
+            e.preventDefault();
+
+            const id = document.getElementById('product-id').value;
+            const name = document.getElementById('product-name').value;
+            const category = document.getElementById('product-category').value;
+            const description = document.getElementById('product-desc').value;
+            const image = previewImg.src;
+
+            if (!image || image === '') {
+                alert('请上传产品图片');
+                return;
+            }
+
+            if (id) {
+                // Edit existing product
+                const productIndex = products.findIndex(p => p.id === parseInt(id));
+                if (productIndex !== -1) {
+                    products[productIndex] = {
+                        ...products[productIndex],
+                        name,
+                        category,
+                        description,
+                        image
+                    };
+                }
+            } else {
+                // Add new product
+                const newId = products.length > 0 ? Math.max(...products.map(p => p.id)) + 1 : 1;
+                products.push({
+                    id: newId,
+                    name,
+                    category,
+                    description,
+                    image
+                });
+            }
+
+            // Save to localStorage
+            localStorage.setItem('donsener_products', JSON.stringify(products));
+
+            // Close modal and re-render
+            closeProductModal();
+            renderProducts();
+        }
+
+        // Delete product
+        function deleteProduct(id) {
+            if (confirm('确定要删除这个产品吗？')) {
+                products = products.filter(p => p.id !== id);
+                localStorage.setItem('donsener_products', JSON.stringify(products));
+                renderProducts();
+            }
+        }
+
+        // Close modal when clicking outside
+        productModal.addEventListener('click', function(e) {
+            if (e.target === productModal) {
+                closeProductModal();
+            }
+        });
+
+        detailModal.addEventListener('click', function(e) {
+            if (e.target === detailModal) {
+                closeDetailModal();
+            }
+        });
+
+        // Hero Carousel
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.carousel-slide');
+        const indicators = document.querySelectorAll('.carousel-indicator');
+        const totalSlides = slides.length;
+
+        function showSlide(index) {
+            slides.forEach((slide, i) => {
+                slide.style.opacity = i === index ? '1' : '0';
+            });
+            indicators.forEach((indicator, i) => {
+                indicator.style.opacity = i === index ? '1' : '0.5';
+            });
+        }
+
+        function nextSlide() {
+            currentSlide = (currentSlide + 1) % totalSlides;
+            showSlide(currentSlide);
+        }
+
+        // Auto-advance carousel every 5 seconds
+        setInterval(nextSlide, 5000);
+
+        // Click on indicators to jump to slide
+        indicators.forEach((indicator, index) => {
+            indicator.addEventListener('click', () => {
+                currentSlide = index;
+                showSlide(currentSlide);
+            });
+        });
+
+        // Case Modal
+        const caseModal = document.getElementById('case-modal');
+        const caseModalImage = document.getElementById('case-modal-image');
+        const caseModalTitle = document.getElementById('case-modal-title');
+        const caseModalDescription = document.getElementById('case-modal-description');
+        const closeCaseModal = document.getElementById('close-case-modal');
+
+        // Case data
+        const cases = [
+            {
+                id: 1,
+                title: '新能源汽车电机零件清洗',
+                image: 'https://aka.doubaocdn.com/s/dCgh1wCuWq',
+                description: '针对新能源汽车电机齿、轴承类零件的清洗需求，我们的喷淋型清洗剂实现了常温低泡清洗，防锈清洗二合一，解决了客户的清洁度与防锈难题，助力HVN噪音前处理工艺。'
+            },
+            {
+                id: 2,
+                title: '半导体晶圆抛光后清洗',
+                image: '半导体案例.png',
+                description: '为碳化硅、蓝宝石晶圆抛光后清洗提供专用CMP清洗剂，对抛光液残留具有优异的剥离性，低残留易漂洗，满足半导体行业的超高清洁度要求，助力芯片制造工艺。'
+            },
+            {
+                id: 3,
+                title: '水性防锈剂案例',
+                image: '防锈剂案例.png',
+                description: '水性防锈切削液测试显示，AE-356F 改款性能均衡，28h 盐雾测试钢板未锈，防锈表现优于竞品。'
+            },
+            {
+                id: 4,
+                title: '拓普 480h 盐雾测试案例',
+                image: '拓普.png',
+                description: '拓普工件防锈油测试，三款油品盐雾测试均达 500h 以上防锈效果，完全满足客户防锈需求。'
+            },
+            {
+                id: 5,
+                title: '嘉兴双环热处理清洗案例',
+                image: '嘉兴案例.png',
+                description: '嘉兴双环齿轮清洗测试，L229 清洗剂去油污强残留低，清洗防锈二合一，适配热处理工艺优于竞品。'
+            }
+        ];
+
+        // Add click event to case cards
+        document.querySelectorAll('.case-card').forEach(card => {
+            card.addEventListener('click', function() {
+                const caseId = parseInt(this.getAttribute('data-case'));
+                const caseData = cases.find(c => c.id === caseId);
+                
+                if (caseData) {
+                    caseModalImage.src = caseData.image;
+                    caseModalImage.alt = caseData.title;
+                    caseModalTitle.textContent = caseData.title;
+                    caseModalDescription.textContent = caseData.description;
+                    caseModal.classList.remove('hidden');
+                }
+            });
+        });
+
+        // Close case modal
+        closeCaseModal.addEventListener('click', function() {
+            caseModal.classList.add('hidden');
+        });
+
+        // Close modal when clicking outside
+        caseModal.addEventListener('click', function(e) {
+            if (e.target === caseModal) {
+                caseModal.classList.add('hidden');
+            }
+        });
+
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const href = this.getAttribute('href');
+                if (href === '#' || href === '') return;
+                
+                e.preventDefault();
+                const target = document.querySelector(href);
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Contact Form Submission
+        const contactForm = document.getElementById('contact-form');
+        if (contactForm) {
+            contactForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                // Get form data
+                const formData = new FormData(this);
+                const formDataObject = Object.fromEntries(formData);
+                
+                // Validate form
+                if (!formDataObject.name || !formDataObject.phone || !formDataObject.message) {
+                    alert('请填写必填字段');
+                    return;
+                }
+                
+                // Simulate form submission
+                alert('需求提交成功！我们会尽快与您联系。');
+                this.reset();
+            });
+        }
+
+        // Location Image Modal
+        const locationImage = document.getElementById('location-image');
+        if (locationImage) {
+            locationImage.addEventListener('click', function() {
+                caseModalImage.src = this.src;
+                caseModalImage.alt = '公司位置地图';
+                caseModalTitle.textContent = '公司位置';
+                caseModalDescription.textContent = '江苏省昆山市花桥镇金柏路36号21栋401号厂房';
+                caseModal.classList.remove('hidden');
+            });
+        }
+    </script>
+</body>
+</html>
